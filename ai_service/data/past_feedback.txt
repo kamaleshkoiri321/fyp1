@@ -1,0 +1,37 @@
+## Past Interview Feedback Examples
+
+### Candidate A — Software Engineer (Hired)
+Technical Score: 8/10
+Communication Score: 9/10
+Confidence Score: 8/10
+Strengths: Strong understanding of distributed systems. Excellent ability to explain complex concepts with clear analogies. Demonstrated deep knowledge of database optimization and indexing strategies. Provided real-world examples from previous projects. Good awareness of trade-offs between different architectural approaches.
+Weaknesses: Slightly hesitant on newer cloud-native patterns. Could improve knowledge of container orchestration specifics.
+Improvement Suggestions: Explore Kubernetes and service mesh patterns. Practice system design interviews for large-scale scenarios.
+Final Recommendation: Hire — Strong technical foundation with excellent communication skills.
+
+### Candidate B — Backend Developer (Maybe)
+Technical Score: 6/10
+Communication Score: 5/10
+Confidence Score: 5/10
+Strengths: Decent understanding of REST API design. Familiarity with Python and FastAPI. Showed some knowledge of testing practices.
+Weaknesses: Struggled to explain database normalization clearly. Could not differentiate between various caching strategies. Responses lacked structure and concrete examples. Frequent use of filler words and long pauses.
+Improvement Suggestions: Study database fundamentals including normalization forms and indexing. Practice structured communication using the STAR method. Build projects that involve caching layers to gain practical experience.
+Final Recommendation: Maybe — Shows potential but needs significant improvement in core areas.
+
+### Candidate C — Full Stack Developer (Rejected)
+Technical Score: 3/10
+Communication Score: 4/10
+Confidence Score: 3/10
+Strengths: Basic familiarity with HTML/CSS. Showed some enthusiasm for learning.
+Weaknesses: Unable to explain how HTTP works at a fundamental level. Could not describe any design patterns. No understanding of state management in frontend frameworks. Significant gaps in JavaScript fundamentals. Could not write basic SQL queries.
+Improvement Suggestions: Complete structured courses in web development fundamentals. Build multiple full-stack projects from scratch. Study computer science fundamentals including data structures and algorithms. Practice explaining technical concepts out loud.
+Final Recommendation: Reject — Fundamental knowledge gaps across all assessed areas.
+
+### Candidate D — DevOps Engineer (Hired)
+Technical Score: 9/10
+Communication Score: 7/10
+Confidence Score: 9/10
+Strengths: Exceptional knowledge of CI/CD pipelines and infrastructure as code. Strong understanding of Docker, Kubernetes, and cloud platforms. Clear explanations of monitoring and observability practices. Demonstrated practical experience with incident response.
+Weaknesses: Communication could be more concise at times. Occasionally went into excessive technical detail when a high-level overview was sufficient.
+Improvement Suggestions: Practice tailoring technical explanations to the audience's knowledge level. Work on summarizing complex topics more concisely.
+Final Recommendation: Hire — Outstanding technical depth with excellent hands-on experience.

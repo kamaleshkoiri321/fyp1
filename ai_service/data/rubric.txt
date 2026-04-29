@@ -1,0 +1,51 @@
+Interview Evaluation Rubric
+
+Technical Accuracy (Score 1-10)
+- 9-10: Expert-level depth, precise terminology, ties concepts to production code/examples (e.g., "Used Redis for caching to reduce latency by 40%")
+- 7-8: Solid grasp, minor gaps fixed with probing, relevant examples provided
+- 5-6: Basic knowledge, some inaccuracies, lacks production context
+- 3-4: Frequent errors, superficial answers, can't defend choices
+- 1-2: Major misconceptions, unable to explain basics
+
+Problem-Solving & Coding (Score 1-10) *Must demo live coding*
+- 9-10: Efficiently solves problems (e.g., optimizes O(n^2) to O(n)), handles edge cases, clean code
+- 7-8: Solves correctly with hints, considers trade-offs (time/space), readable code
+- 5-6: Partial solution, misses optimizations/edges, basic code works
+- 3-4: Struggles with logic, incomplete/inaccurate code
+- 1-2: Can't code basics, syntax errors, no structure
+
+Communication Skills (Score 1-10)
+- 9-10: Crystal-clear, structured (e.g., "First, here's the approach; then trade-offs"), adapts to interviewer
+- 7-8: Logical flow, good examples, minimal jargon overload
+- 5-6: Understandable but rambling, few examples
+- 3-4: Confusing, jumps topics, needs constant clarification
+- 1-2: Incoherent, can't convey ideas
+
+Confidence & Role Fit (Score 1-10) *Combined for efficiency*
+- 9-10: Poised, owns answers, shows enthusiasm for role/company challenges
+- 7-8: Steady, minor hesitations, aligns skills to job needs
+- 5-6: Hesitant but pushes through, generic fit
+- 3-4: Low energy, over-hedges, poor cultural signals (e.g., no teamwork examples)
+- 1-2: Uncommitted, defensive, no role passion
+
+Strengths Assessment Criteria
+- Nails core role skills (e.g., React for FE, Node for BE)
+- Delivers live code/demo with best practices (e.g., error handling, scalability)
+- Quantifies impact (e.g., "Built feature serving 10k users")
+- Shows collaboration/awareness (e.g., "Discussed with team on API design")
+- Handles follow-ups on trade-offs/edges proactively
+- Adapts quickly to feedback/probes
+
+Weaknesses Assessment Criteria (Red Flags for Reject)
+- Fails live coding or core tech demo
+- No real project impact/examples (just theory)
+- Ignores edges, security, or scalability
+- Buzzword-heavy without substance
+- Poor listening/team fit (e.g., argues vs. collaborates)
+- Inconsistent under pressure
+
+Final Recommendation
+- Strong Hire: Average 8+ across categories, 2+ strengths, no red flags
+- Hire: Average 7-8, strong in 2+ categories, minor gaps
+- Maybe (Needs Training): Average 5-7, excels in 1 area, coachable gaps
+- Reject: Average <5, or any red flag (e.g., no coding, major tech gaps)—does not meet company standards

@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Interview Feedback System</title>
+    <meta
+      name="description"
+      content="AI-powered interview evaluation with transcription, structured feedback, and PDF reports."
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/static/css/styles.css" />
+  </head>
+
+  <body>
+    <div class="bg-grid"></div>
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+
+    <div class="container">
+      <header>
+        <div class="logo">
+          <div class="logo-icon">🎯</div>
+          <h1>AI Interview Feedback</h1>
+        </div>
+        <p>Upload or record your interview audio to get AI-powered feedback</p>
+      </header>
+
+      <!-- Step 1: Audio Input -->
+      <div class="card" id="inputCard">
+        <h2>
+          <span
+            class="icon"
+            style="background: rgba(59, 130, 246, 0.15); color: var(--accent)"
+            >🎤</span
+          >
+          Interview Audio
+        </h2>
+
+        <div
+          class="upload-zone"
+          id="uploadZone"
+          onclick="document.getElementById('audioFile').click()"
+        >
+          <div class="upload-icon">📁</div>
+          <p>Drop your audio file here or <b>click to browse</b></p>
+          <p style="font-size: 12px; margin-top: 6px; color: var(--text-muted)">
+            .wav, .mp3, .webm, .m4a, .ogg
+          </p>
+          <div class="file-name" id="fileName"></div>
+          <input type="file" id="audioFile" accept="audio/*" />
+        </div>
+
+        <div class="divider">OR</div>
+
+        <div class="recorder">
+          <div class="rec-controls">
+            <button class="rec-btn" id="startRec" title="Start Recording">
+              🎙️
+            </button>
+            <button
+              class="rec-btn"
+              id="stopRec"
+              title="Stop Recording"
+              disabled
+            >
+              ⏹️
+            </button>
+          </div>
+          <div class="rec-status" id="recStatus">
+            Click the microphone to start recording
+          </div>
+        </div>
+
+        <div class="actions">
+          <button class="btn btn-primary" id="transcribeBtn" disabled>
+            ⚡ Transcribe Audio
+          </button>
+        </div>
+      </div>
+
+      <!-- Transcription Loader -->
+      <div class="loader" id="transcribeLoader">
+        <div class="spinner"></div>
+        <p>Transcribing audio with Whisper AI...</p>
+      </div>
+
+      <!-- Step 2: Transcript -->
+      <div class="card hidden" id="transcriptCard">
+        <h2>
+          <span
+            class="icon"
+            style="background: rgba(139, 92, 246, 0.15); color: var(--purple)"
+            >📝</span
+          >
+          Transcript
+        </h2>
+        <div class="transcript-box" id="transcriptText"></div>
+        <div class="actions">
+          <button class="btn btn-primary" id="feedbackBtn">
+            🤖 Generate Feedback
+          </button>
+          <button class="btn btn-secondary" id="editTranscriptBtn">
+            ✏️ Edit
+          </button>
+        </div>
+      </div>
+
+      <!-- Feedback Loader -->
+      <div class="loader" id="feedbackLoader">
+        <div class="spinner"></div>
+        <p>Analyzing with Qwen — generating structured feedback...</p>
+      </div>
+
+      <!-- Step 3: Feedback -->
+      <div class="card hidden" id="feedbackCard">
+        <h2>
+          <span
+            class="icon"
+            style="background: rgba(16, 185, 129, 0.15); color: var(--green)"
+            >📊</span
+          >
+          Interview Feedback
+        </h2>
+
+        <div style="text-align: center; margin-bottom: 20px">
+          <div class="recommendation-badge" id="recBadge"></div>
+        </div>
+
+        <div class="scores-grid" id="scoresGrid"></div>
+
+        <div class="feedback-section" id="strengthsSection">
+          <h3>💪 Strengths</h3>
+          <ul class="feedback-list" id="strengthsList"></ul>
+        </div>
+
+        <div class="feedback-section" id="weaknessesSection">
+          <h3>⚠️ Weaknesses</h3>
+          <ul class="feedback-list" id="weaknessesList"></ul>
+        </div>
+
+        <div class="feedback-section" id="suggestionsSection">
+          <h3>💡 Improvement Suggestions</h3>
+          <ul class="feedback-list" id="suggestionsList"></ul>
+        </div>
+
+        <div class="actions">
+          <button class="btn btn-green" id="downloadPdfBtn">
+            📄 Download PDF Report
+          </button>
+          <button class="btn btn-secondary" id="startOverBtn">
+            🔄 Start Over
+          </button>
+        </div>
+      </div>
+
+      <!-- PDF Loader -->
+      <div class="loader" id="pdfLoader">
+        <div class="spinner"></div>
+        <p>Generating PDF report...</p>
+      </div>
+    </div>
+
+    <script src="/static/js/app.js"></script>
+  </body>
+</html>
